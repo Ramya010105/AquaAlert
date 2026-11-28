@@ -1,0 +1,3 @@
+Water leakage, pipeline damage, and water supply issues are common problems that often remain unresolved due to delayed complaint registration and poor coordination. Traditional manual methods make it difficult to track complaints and assign technicians efficiently.
+
+AquaAlert is a Salesforce-based water complaint management system that allows users to register complaints, administrators to assign technicians, and technicians to update repair status. It maintains complaint, location, technician, and repair records in one centralized platform to ensure faster and more efficient complaint resolution.
