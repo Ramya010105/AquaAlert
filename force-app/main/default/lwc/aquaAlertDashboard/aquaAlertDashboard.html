@@ -1,0 +1,51 @@
+<template>
+    <lightning-card title="AquaAlert Dashboard" icon-name="utility:water">
+
+        <div class="slds-p-around_medium dashboard">
+
+            <h1>Welcome to AquaAlert</h1>
+            <p>Citizen Complaint and Water Management System</p>
+
+            <div class="stats-container">
+
+                <div class="stat-box">
+                    <h2>Total Complaints</h2>
+                    <p>{totalComplaints}</p>
+                </div>
+
+                <div class="stat-box">
+                    <h2>New Complaints</h2>
+                    <p>{newComplaints}</p>
+                </div>
+
+                <div class="stat-box">
+                    <h2>Assigned Complaints</h2>
+                    <p>{assignedComplaints}</p>
+                </div>
+
+                <div class="stat-box">
+                    <h2>Resolved Complaints</h2>
+                    <p>{resolvedComplaints}</p>
+                </div>
+
+            </div>
+
+            <h2 class="slds-m-top_large">Recent Complaints</h2>
+
+            <template if:true={complaints}>
+                <template for:each={complaints} for:item="complaint">
+                    <div key={complaint.Id} class="slds-box slds-m-top_small">
+                        <p><strong>{complaint.Name}</strong></p>
+                        <p>Priority: {complaint.Priority__c}</p>
+                        <p>Status: {complaint.Status__c}</p>
+                    </div>
+                </template>
+            </template>
+
+            <template if:true={error}>
+                <p>Error loading complaints.</p>
+            </template>
+
+        </div>
+    </lightning-card>
+</template>
